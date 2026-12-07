@@ -1632,6 +1632,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "BradUrbiz-Lodestone",
+    "projectName": "Lodestone",
+    "demoUrl": "https://lodestone-nav.onrender.com/",
+    "codeUrl": "https://github.com/BradUrbiz/Lodestone",
+    "githubUsername": "BradUrbiz",
+    "imageSrc": "/gallery/screenshots/BradUrbiz-Lodestone.webp"
+  },
+  {
     "recordId": "PeterBohan-FocusWeaver",
     "projectName": "FocusWeaver",
     "demoUrl": "https://github.com/PeterBohan/FocusWeaver/releases/tag/v1.0.0",

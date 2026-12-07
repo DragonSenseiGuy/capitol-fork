@@ -1632,6 +1632,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "sohan-bhat-taro",
+    "projectName": "Taro",
+    "demoUrl": "https://trytaro.vercel.app",
+    "codeUrl": "https://github.com/sohan-bhat/taro",
+    "githubUsername": "sohan-bhat",
+    "imageSrc": "/gallery/screenshots/sohan-bhat-taro.png"
+  },
+  }
     "recordId": "BradUrbiz-Lodestone",
     "projectName": "Lodestone",
     "demoUrl": "https://lodestone-nav.onrender.com/",
